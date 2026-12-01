@@ -34,7 +34,7 @@ Issues = "https://github.com/winplaybox-npm/my-package/issues"
 Changelog = "https://github.com/winplaybox-npm/my-package/blob/main/CHANGELOG.md"
 
 [dependency-groups]
-dev = ["pytest>=8", "mypy>=1.10", "ruff>=0.17.6", "build>=1.6.1", "twine>=5"]
+dev = ["pytest>=8", "mypy>=1.10", "ruff>=0.17.6", "build>=1.6.1", "twine>=7.0.0"]
 
 [tool.hatch.build.targets.sdist]
 include = ["src", "tests", "README.md", "CHANGELOG.md", "LICENSE"]
